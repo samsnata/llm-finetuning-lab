@@ -1,0 +1,1 @@
+LLM adaptation research lab focused on reproducible SFT data preparation, group-aware train/validation splits, and leakage prevention.
