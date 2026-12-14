@@ -1,5 +1,8 @@
 # LLM Fine-Tuning Lab | Dataset Engineering
 
+![llm-finetuning-lab portfolio hero graphic](docs/hero.svg)
+
+
 **A reproducible preparation layer for supervised fine-tuning, designed to reduce leakage between training and validation samples.**
 
 ![LLM Fine-Tuning Lab | Dataset Engineering — architecture overview](docs/overview.svg)
